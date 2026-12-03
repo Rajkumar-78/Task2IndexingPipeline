@@ -1,0 +1,5 @@
+INFORMATION SECURITY POLICY
+Data Handling
+Confidential company information must be stored only in approved company systems. Employees must not share passwords.
+Incident Reporting
+Suspected security incidents must be reported to the IT security team immediately.
